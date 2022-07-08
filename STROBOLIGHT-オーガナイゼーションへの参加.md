@@ -12,7 +12,7 @@
 
 1. まず[signup](https://github.com/signup)からアカウントを作成お願いします。
     * プライベート用とは異なる(所属企業に紐づいた)アカウントにしたい場合は会社のメールアドレスで登録をお願いします。
-    * プライベート用とは異なる(所属企業に紐づいた)アカウント名はishitsuka-strobolight-co-jpなどわかりやすいものだと嬉しいです。
+    * プライベート用とは異なる(所属企業に紐づいた)アカウント名は`ishitsuka-strobolight-co-jp`などわかりやすいものだと嬉しいです。
 1. 社内情報へのアクセス時にMFAは必須になっていますので、[こちら](https://github.com/settings/security)で設定をお願いします。
     * Githubのアカウントは個人管理となります。MFAを無くした場合、オーガナイゼーションからフォローできず回復が難しいため、設定時に表示されるRecovery codesを保存したり、追加のFallback SMS numberを設定するなどもお願いいたします。
 1. [Public profile](https://github.com/settings/profile)ページにてName(氏名)、Company(会社名 :STROBOLIGHT社員は`Strobolight`)の設定をお願いします。
