@@ -14,7 +14,7 @@
     * プライベート用とは異なる(所属企業に紐づいた)アカウントにしたい場合は会社のメールアドレスで登録をお願いします。
     * プライベート用とは異なる(所属企業に紐づいた)アカウント名は`ishitsuka-strobolight-co-jp`などわかりやすいものだと嬉しいです。
 1. 社内情報へのアクセス時にMFAは必須になっていますので、[こちら](https://github.com/settings/security)で設定をお願いします。
-    * Githubのアカウントは個人管理となります。MFAを無くした場合、オーガナイゼーションからフォローできず回復が難しいため、設定時に表示されるRecovery codesを保存したり、追加のFallback SMS numberを設定するなどもお願いいたします。
+    * Githubのアカウントは個人管理となります。MFAを無くした場合、オーガナイゼーションからフォローできず回復が難しいため、設定時に表示される[Recovery codes](https://github.com/settings/auth/recovery-codes)をご自身からしかアクセスできない安全な場所に保存したり、追加のFallback SMS numberを[設定](https://github.com/settings/two_factor_authentication/configure)するなど、アカウントアクセスを失わない対応も併せてお願いいたします。
 1. [Public profile](https://github.com/settings/profile)ページにてName(氏名)、Company(会社名 :STROBOLIGHT社員は`Strobolight`)の設定をお願いします。
 1. 本人確認がしやすいように[Public profile](https://github.com/settings/profile)ページ右上のProfile picture(アイコン)の設定をお願いします。
 
